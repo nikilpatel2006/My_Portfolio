@@ -1,4 +1,4 @@
-# Nikhil Patel — Personal Portfolio
+# Nikhil Patel — My Personal Portfolio
 
 A modern, responsive personal portfolio website showcasing my work and experience in **Electronics & Communication Engineering**, with a focus on **Embedded Systems, IoT, PCB Design, MATLAB, and practical electronics**.
 
